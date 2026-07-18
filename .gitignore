@@ -1,0 +1,9 @@
+node_modules/
+.next/
+.env*
+*.tsbuildinfo
+next-env.d.ts
+scripts/bulk-music/audio/*
+scripts/bulk-music/covers/*
+!scripts/bulk-music/audio/.gitkeep
+!scripts/bulk-music/covers/.gitkeep
